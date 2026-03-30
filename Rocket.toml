@@ -1,0 +1,8 @@
+[default]
+address = "127.0.0.1"
+port = 8080
+log = "normal"
+
+[default.databases.db]
+url = "db.db"
+
